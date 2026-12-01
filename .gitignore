@@ -1,0 +1,8 @@
+node_modules
+.vercel
+.env*
+eval/audio
+eval/results
+.DS_Store
+__pycache__/
+*.shortcut

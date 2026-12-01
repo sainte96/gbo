@@ -1,0 +1,16 @@
+{
+  "name": "gbo",
+  "private": true,
+  "type": "module",
+  "description": "Transcribes WhatsApp voice notes with Yoruba accents, Yoruba and Pidgin, via an iOS Shortcut",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke.ts",
+    "eval": "node scripts/eval.ts",
+    "token": "node -e \"console.log(require('node:crypto').randomBytes(18).toString('base64url'))\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
